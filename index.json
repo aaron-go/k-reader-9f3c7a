@@ -1,6 +1,14 @@
 {
   "documents": [
     {
+      "id": "i-can-say",
+      "title": "我会说",
+      "description": "把不知道说成一句完整的话，并记住自己的事",
+      "file": "i-can-say.json",
+      "bytes": 312058,
+      "updated": "2026-12-05T19:38:34+08:00"
+    },
+    {
       "id": "classroom-english-2",
       "title": "课堂英语 2",
       "description": "排队、一起玩、我饿了和对不起",
